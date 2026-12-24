@@ -1,0 +1,13 @@
+node_modules/
+frontend/dist/
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.env
+*.log
+backend/weights/*
+!backend/weights/README.md
+runs/
+*.zip

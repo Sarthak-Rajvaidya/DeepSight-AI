@@ -1,0 +1,21 @@
+# Python 3.12. PyPI's default torch wheel is CPU-only on Windows (see README for CUDA).
+torch==2.15.0
+torchvision==0.29.2
+ultralytics==8.4.234
+easyocr==1.7.2
+lap==0.5.14
+fastapi==0.168.0
+uvicorn[standard]==0.56.0
+pydantic==2.14.4
+pydantic-settings==2.16.4
+python-multipart==0.0.34
+SQLAlchemy==2.1.10
+alembic==1.20.1
+psycopg[binary]==3.3.10
+pillow==13.0.0
+numpy==2.5.5
+# OpenCV is installed by ultralytics (opencv-python) and easyocr (opencv-python-headless)
+
+# testing
+pytest==9.2.0
+httpx==0.29.0

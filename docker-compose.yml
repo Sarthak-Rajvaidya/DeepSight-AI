@@ -1,0 +1,19 @@
+# PostgreSQL for development. Run the backend and frontend natively (see README).
+services:
+  db:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_USER: deepsight
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-deepsight_dev}
+      POSTGRES_DB: deepsight
+    ports:
+      - "127.0.0.1:5432:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+      - ./database/init:/docker-entrypoint-initdb.d:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U deepsight"]
+      interval: 5s
+      retries: 10
+volumes:
+  pgdata:
